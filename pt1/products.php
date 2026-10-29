@@ -328,6 +328,9 @@ ob_start();
                             </a>
                         </td>
                     </tr>
+                    <tr>
+                        <td colspan="8" class="text-center">No products found</td>
+                    </tr>
                 </tbody>
             </table>
         </div>

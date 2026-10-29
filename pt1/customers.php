@@ -145,6 +145,9 @@ ob_start();
                             </a>
                         </td>
                     </tr>
+                    <tr>
+                        <td colspan="6" class="text-center">No customers found</td>
+                    </tr>
                 </tbody>
             </table>
         </div>

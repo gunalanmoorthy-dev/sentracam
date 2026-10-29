@@ -133,6 +133,9 @@ ob_start();
                             </a>
                         </td>
                     </tr>
+                    <tr>
+                        <td colspan="5" class="text-center">No staffs found</td>
+                    </tr>
                 </tbody>
             </table>
         </div>
