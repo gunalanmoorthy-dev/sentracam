@@ -1,0 +1,87 @@
+SENTRACAM — PT1 PRODUCT IMAGE SOURCES
+
+Educational coursework. Images belong to TP-Link / Tapo.
+Product photography: https://www.tapo.com/us/smart-home/security-camera/
+Images are stored locally so links do not depend on hotlinking.
+Two distinct images for each of 10 smart security camera models.
+Prices, stock and business records in this project are demonstration data.
+
+Tapo C103
+images/tapo-c103.png
+https://static.tp-link.com/upload/image-header/Tapo_C103_US_1.6_overview_normal_20250507082405z.png
+
+Tapo C103
+images/tapo-c103-detail.jpg
+https://static.tp-link.com/upload/image-line/Tapo_C103_US_1.6_overview_08_normal_20250507082643d.jpg
+
+Tapo C104
+images/tapo-c104.png
+https://static.tp-link.com/upload/image-header/Tapo_C104_US_1.6_overview_normal_20250611085959r.png
+
+Tapo C104
+images/tapo-c104-detail.jpg
+https://static.tp-link.com/upload/image-line/Tapo_C104_US_1.6_overview_09_normal_20250611090254s.jpg
+
+Tapo C236
+images/tapo-c236.png
+https://static.tp-link.com/upload/image-header/Tapo_C236_EU_1.0_overview_normal_20250618013724r.png
+
+Tapo C236
+images/tapo-c236-detail.jpg
+https://static.tp-link.com/upload/image-line/Tapo_C236_EU_1.0_overview_17_normal_20250618031518u.jpg
+
+Tapo C113
+images/tapo-c113.png
+https://static.tp-link.com/upload/image-header/Tapo_C113_US_1.0_overview_normal_20250409023645x.png
+
+Tapo C113
+images/tapo-c113-detail.jpg
+https://static.tp-link.com/upload/image-line/Tapo_C113_US_1.0_overview_09-EU_normal_20250507021842m.jpg
+
+Tapo C246D
+images/tapo-c246d.png
+https://static.tp-link.com/upload/image-header/Tapo_C246D_UN_1.0_product_images_01_normal_20250519022854b.png
+
+Tapo C246D
+images/tapo-c246d-detail.jpg
+https://static.tp-link.com/upload/image-line/Tapo_C246D_UN_1.0_Overview_13_normal_20250529023412n.jpg
+
+Tapo C207
+images/tapo-c207.png
+https://static.tp-link.com/upload/image-header/Tapo_C207_US_1.0_overview_normal_20250425013955j.png
+
+Tapo C207
+images/tapo-c207-detail.jpg
+https://static.tp-link.com/upload/image-line/Tapo_C207_US_1.0_overview_16_normal_20250509015457o.jpg
+
+Tapo C217
+images/tapo-c217.png
+https://static.tp-link.com/upload/image-header/Tapo_C217_US_1.6_overview_normal_20250507063158w.png
+
+Tapo C217
+images/tapo-c217-detail.jpg
+https://static.tp-link.com/upload/image-line/Tapo_C217_US_1.6_overview_16_normal_20250507064229n.jpg
+
+Tapo C460
+images/tapo-c460.png
+https://static.tp-link.com/upload/image-header/Tapo_C460_EU_1.0_overview_01_normal_20250523212500o.png
+
+Tapo C460
+images/tapo-c460-detail.jpg
+https://static.tp-link.com/upload/image-line/Tapo_C460_EU_1.0_overview_13_normal_20250226014331i.jpg
+
+Tapo C216
+images/tapo-c216.png
+https://static.tp-link.com/upload/image-header/Tapo_C216_EU_1.0_overview_normal_20250401093841y.png
+
+Tapo C216
+images/tapo-c216-detail.jpg
+https://static.tp-link.com/upload/image-line/Tapo_C216_EU_1.0_overview_14_normal_20250401095004o.jpg
+
+Tapo C206
+images/tapo-c206.png
+https://static.tp-link.com/upload/image-header/Tapo_C206_EU_1.0_overview_normal_20250321074953d.png
+
+Tapo C206
+images/tapo-c206-detail.jpg
+https://static.tp-link.com/upload/image-line/Tapo_C206_EU_1.0_overview_14_normal_20250321075451j.jpg
