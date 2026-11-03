@@ -77,7 +77,9 @@ INSERT INTO staffs VALUES
 ('S003', 'Mei Tan',     '016-7890123',  'mei@example.com');
 
 INSERT INTO orders VALUES
-('O001', '2026-10-03', 'S001', 'C001');
+('O001', '2026-10-03', 'S001', 'C001'),
+('O002', '2026-10-05', 'S002', 'C002'),
+('O003', '2026-10-07', 'S003', 'C003');
 
 INSERT INTO order_details (order_num, product_num, quantity) VALUES
 ('O001', 'P001', 2),

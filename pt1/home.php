@@ -69,7 +69,7 @@ ob_start();
                 <div class="card-body">
                     <i class="bi bi-cart text-primary fs-3"></i>
                     <h5 class="mt-3">Orders</h5>
-                    <p class="display-6 mb-3">1</p>
+                    <p class="display-6 mb-3">3</p>
                     <a href="orders.php" class="btn btn-outline-primary">Open Orders</a>
                 </div>
             </div>
