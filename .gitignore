@@ -1,0 +1,20 @@
+# Only the project tutorials and the final project are in this repo
+/*
+!/.gitignore
+!/README.md
+!/pt1/
+!/pt2/
+!/pt3/
+!/project/
+
+# Secrets: real database password, CAPTCHA secret and Gemini key.
+# Copy the matching *.example.php file and fill in your own values.
+/pt2/core/database.php
+/pt3/core/database.php
+/project/core/database.php
+/project/core/config.php
+
+# Editor and OS files
+.vscode/
+._*
+.DS_Store
