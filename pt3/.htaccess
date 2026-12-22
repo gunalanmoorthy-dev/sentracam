@@ -1,6 +1,9 @@
 RewriteEngine On
 RewriteBase /users/a218538/pt3/
 
+# Block direct access to the internal folders
+RewriteRule ^(core|controllers|models|views|database)(/|$) - [F,L]
+
 # If the request is not pointing to a real file or folder
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
